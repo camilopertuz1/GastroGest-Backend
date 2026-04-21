@@ -1,0 +1,9 @@
+{
+  "name": "gastrogest-backend",
+  "version": "1.0.0",
+  "description": "API documentada para GastroGest",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
